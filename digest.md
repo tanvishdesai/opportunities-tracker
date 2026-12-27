@@ -1,3 +1,4 @@
-# New research opportunities — 2026-12-23
+# New research opportunities — 2026-12-27
 
-- **[IIT Hyderabad - Careers]** [Advertisement for the post of Junior Research Fellow (JRF) (No. of Posts: One) in the Department of Civil Engineering at IIT Hyderabad.](https://iith.ac.in/assets/files/careers/staff/JRF_Civil_Subsurface_Flow-Dec2026.pdf)
+- **[NIT Silchar - Recruitment (all)]** [Applications are invited from Indian citizens for Project Associate-I in the Department of Mechanical Engineering](https://www.nits.ac.in/storage/CareerDocument/Career_6b2d0234d557e.pdf)
+- **[NIT Silchar - Recruitment (all)]** [Applications are invited from Indian citizens for Project Associate-I in the Department of Mechanical Engineering](https://www.nits.ac.in/storage/CareerDocument/Career_6b2d0234d557e.pdf)
